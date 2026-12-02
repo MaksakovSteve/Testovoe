@@ -1,0 +1,7 @@
+{
+  "status": 400,
+  "error": {
+    "code": 1003,
+    "message": "Parameter 'q' not provided."
+  }
+}

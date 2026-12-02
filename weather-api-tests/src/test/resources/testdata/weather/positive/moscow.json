@@ -1,0 +1,30 @@
+{
+  "location": {
+    "name": "Moscow",
+    "region": "Moscow City",
+    "country": "Russia",
+    "lat": 55.75,
+    "lon": 37.62,
+    "tz_id": "Europe/Moscow",
+    "localtime_epoch": 1733083200,
+    "localtime": "2024-12-01 21:00"
+  },
+  "current": {
+    "last_updated_epoch": 1733083200,
+    "last_updated": "2024-12-01 21:00",
+    "temp_c": -5.0,
+    "temp_f": 23.0,
+    "is_day": 0,
+    "condition": {
+      "text": "Light snow",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/326.png",
+      "code": 1213
+    },
+    "wind_kph": 12.2,
+    "humidity": 85,
+    "cloud": 90,
+    "feelslike_c": -9.0,
+    "pressure_mb": 1015.0,
+    "uv": 0.0
+  }
+}

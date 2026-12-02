@@ -1,0 +1,30 @@
+{
+  "location": {
+    "name": "London",
+    "region": "City of London, Greater London",
+    "country": "United Kingdom",
+    "lat": 51.52,
+    "lon": -0.11,
+    "tz_id": "Europe/London",
+    "localtime_epoch": 1733083200,
+    "localtime": "2024-12-01 18:00"
+  },
+  "current": {
+    "last_updated_epoch": 1733083200,
+    "last_updated": "2024-12-01 18:00",
+    "temp_c": 8.0,
+    "temp_f": 46.4,
+    "is_day": 0,
+    "condition": {
+      "text": "Overcast",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/122.png",
+      "code": 1009
+    },
+    "wind_kph": 18.0,
+    "humidity": 78,
+    "cloud": 100,
+    "feelslike_c": 5.2,
+    "pressure_mb": 1008.0,
+    "uv": 0.0
+  }
+}

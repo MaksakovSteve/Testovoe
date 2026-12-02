@@ -1,0 +1,7 @@
+{
+  "status": 401,
+  "error": {
+    "code": 1002,
+    "message": "API key not provided."
+  }
+}
